@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Palatino Linotype', 'Book Antiqua', Palatino, 'Iowan Old Style', Georgia, serif;
+    --font-ui: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'Cascadia Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace;
+
+    --brass-bright: #e5b869;
+    --brass-mid: #b9893d;
+    --brass-dark: #6d4f22;
+    --aether-cyan: #58e1f0;
+    --aether-deep: #1b6d82;
+    --slate-void: #0d1016;
+    --slate-panel: rgba(20, 23, 30, 0.94);
+    --slate-card: rgba(28, 32, 42, 0.95);
+    --parchment-ink: #efe6d5;
+    --parchment-muted: #b6ab96;
+  }
+
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-ui);
+    background-color: var(--slate-void);
+    color: var(--parchment-ink);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.brass-panel {
+  background-color: var(--slate-panel);
+  border: 1px solid rgba(196, 152, 82, 0.42);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 224, 158, 0.14),
+    0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+.brass-card {
+  background-color: var(--slate-card);
+  border: 1px solid rgba(185, 137, 61, 0.32);
+  box-shadow: inset 0 1px 0 rgba(255, 228, 175, 0.08);
+}
+
+.brass-btn {
+  background-color: rgba(34, 38, 49, 0.95);
+  border: 1px solid rgba(196, 152, 82, 0.42);
+  color: #efe6d5;
+  transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 120ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brass-btn:hover:not(:disabled) {
+  background-color: rgba(52, 56, 68, 0.98);
+  border-color: rgba(229, 184, 105, 0.78);
+}
+
+.brass-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.brass-btn-primary {
+  background-color: #b47c2c;
+  border: 1px solid #f0c97a;
+  color: #120e07;
+  font-weight: 700;
+  box-shadow: inset 0 1px 0 rgba(255, 240, 200, 0.45), 0 4px 14px rgba(0, 0, 0, 0.45);
+  transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 120ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brass-btn-primary:hover:not(:disabled) {
+  background-color: #ca8f38;
+}
+
+.brass-btn-active {
+  background-color: rgba(180, 124, 44, 0.28);
+  border-color: #e5b869;
+  color: #fff2d6;
+}
+
+.aether-btn-active {
+  background-color: rgba(27, 109, 130, 0.4);
+  border-color: #58e1f0;
+  color: #dffbff;
+}
+
+/* Custom slim scrollbars for modals */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(12, 14, 20, 0.6);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(185, 137, 61, 0.45);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(229, 184, 105, 0.7);
+}
